@@ -156,6 +156,10 @@ Reagieren wir dagegen nur auf den Ball, sehen wir plötzlich jemanden neben uns,
 bekommen Angst vor der Kollision und ziehen die Arme ein. Die Visualisierung der
 Kontaktzone verhindert das.
 
+> **Hinweis zu dieser Animation:** Diese Visualisierung ist noch in Arbeit. Die
+> Darstellung der Kontaktzone wird sich noch ändern — die Idee dahinter bleibt
+> dieselbe, die Abbildung zeigt sie aber noch nicht in ihrer endgültigen Form.
+
 <ReceptionZone3D />
 
 ## Block: das Fenster des Gegners schliessen
